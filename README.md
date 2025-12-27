@@ -1,16 +1,68 @@
-## Hi there 👋
+# 👨‍💻 Tiago Fernandes Silva 
 
-<!--
-**tiagofsil/tiagofsil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Desenvolvedor FullStack`**
 
-Here are some ideas to get you started:
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento e análise de dados. Possuo conhecimento sólido em Python e SQL, além de experiência prática com bibliotecas como Pandas e Selenium para manipulação, automação e extração de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho perfil proativo, analítico e orientado a resultados, com interesse em aprimorar continuamente minhas competências técnicas e aplicar boas práticas de desenvolvimento em projetos reais.
+
+Atualmente, busco minha primeira oportunidade na área de Tecnologia da Informação, onde eu possa colocar em prática meus conhecimentos, aprender com profissionais experientes e contribuir para o sucesso da equipe e da empresa.
+
+   <p align="left">
+      <a href="https://github.com/tiagofsil?tab=followers">
+         <img alt="followers" title="Me siga no gitub" src="https://custom-icon-badges.demolab.com/github/followers/tiagofsil?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=seguidores&logoColor=white"/></a>
+      <a href="https://github.com/tiagofsil?tab=repositories&sort=stargazers">
+         <img alt="total de estrelas" title="Total de estrelas no GitHub" src="https://custom-icon-badges.demolab.com/github/stars/tiagofsil?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"/></a>
+   </p>
+
+   ---
+   
+<img 
+    align=left
+    alt="HTML"
+    title="HTML"
+    width="40px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain.svg"  
+/>
+<img
+    align=left
+    alt="CSS3"
+    title="CSS3"
+    width="40px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+    />
+<img
+    align=left
+    alt="PostGreeSQL"
+    title="PostGreeSQL"
+    width="40px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" 
+    />
+<img
+    align=left
+    alt="PYTHON"
+    title="PTHON"
+    width="40px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+   />
+<img
+    align=left
+    alt="Pandas"
+    title="Pandas"
+    width="40px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" 
+    />
+<img
+    align=left
+    alt="PostGreeSQL"
+    title="PostGreeSQL"
+    width="40px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" 
+    />
+
