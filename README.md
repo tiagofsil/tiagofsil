@@ -59,8 +59,8 @@ Atualmente, busco minha primeira oportunidade na Ã¡rea de Tecnologia da InformaÃ
     />
 <img
     align=left
-    alt="PostGreeSQL"
-    title="PostGreeSQL"
+    alt="Selenium"
+    title="Selenium"
     width="40px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" 
