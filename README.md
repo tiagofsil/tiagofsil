@@ -8,6 +8,17 @@ Tenho perfil proativo, analítico e orientado a resultados, com interesse em apr
 
 Atualmente, busco minha primeira oportunidade na área de Tecnologia da Informação, onde eu possa colocar em prática meus conhecimentos, aprender com profissionais experientes e contribuir para o sucesso da equipe e da empresa.
 
+
+
+**`Full Stack Developer`**
+
+Student of Systems Analysis and Development, focused on development and data analysis. I have solid knowledge of Python and SQL, along with hands-on experience using libraries such as Pandas and Selenium for data manipulation, automation, and extraction.
+
+I have a proactive, analytical, and results-driven profile, with a strong interest in continuously improving my technical skills and applying best development practices in real-world projects.
+
+I am currently seeking my first opportunity in the field of Information Technology, where I can put my knowledge into practice, learn from experienced professionals, and contribute to the success of the team and the company.
+
+
    <p align="left">
       <a href="https://github.com/tiagofsil?tab=followers">
          <img alt="followers" title="Me siga no gitub" src="https://custom-icon-badges.demolab.com/github/followers/tiagofsil?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=seguidores&logoColor=white"/></a>
