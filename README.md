@@ -1,79 +1,30 @@
-# 👨‍💻 Tiago Fernandes Silva 
+# Tiago Fernandes
 
-**`Desenvolvedor FullStack`**
+**Analista de dados júnior**
 
-Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento e análise de dados. Possuo conhecimento sólido em Python e SQL, além de experiência prática com bibliotecas como Pandas e Selenium para manipulação, automação e extração de dados.
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em análise de dados. Trabalho com Python, Pandas, SQL e Excel em projetos de tratamento de dados, planilhas e pequenas automações.
 
-Tenho perfil proativo, analítico e orientado a resultados, com interesse em aprimorar continuamente minhas competências técnicas e aplicar boas práticas de desenvolvimento em projetos reais.
+Hoje atuo como analista de e-commerce freelance, comparando produtos entre lojas online. Busco uma oportunidade júnior ou de estágio na área de dados.
 
-Atualmente, busco minha primeira oportunidade na área de Tecnologia da Informação, onde eu possa colocar em prática meus conhecimentos, aprender com profissionais experientes e contribuir para o sucesso da equipe e da empresa.
+### Projetos
 
+- [Análise de vendas de e-commerce](https://github.com/tiagofsil/analise-vendas-ecommerce): limpeza de dados, estatísticas e gráficos com Pandas e Matplotlib
+- [Sistema de cadastro em Python](https://github.com/tiagofsil/sistema-cadastro-python): validação de dados e planilha Excel automática
 
+### Ferramentas
 
-**`Full Stack Developer`**
+Python, Pandas, NumPy, Matplotlib, Selenium, SQL, Excel, Google Sheets, Power BI (básico), HTML e CSS
 
-Student of Systems Analysis and Development, focused on development and data analysis. I have solid knowledge of Python and SQL, along with hands-on experience using libraries such as Pandas and Selenium for data manipulation, automation, and extraction.
+### Idiomas
 
-I have a proactive, analytical, and results-driven profile, with a strong interest in continuously improving my technical skills and applying best development practices in real-world projects.
+Português (nativo) e espanhol (avançado)
 
-I am currently seeking my first opportunity in the field of Information Technology, where I can put my knowledge into practice, learn from experienced professionals, and contribute to the success of the team and the company.
+### Contato
 
+[LinkedIn](https://www.linkedin.com/in/tiago-fsil/)
 
-   <p align="left">
-      <a href="https://github.com/tiagofsil?tab=followers">
-         <img alt="followers" title="Me siga no gitub" src="https://custom-icon-badges.demolab.com/github/followers/tiagofsil?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=seguidores&logoColor=white"/></a>
-      <a href="https://github.com/tiagofsil?tab=repositories&sort=stargazers">
-         <img alt="total de estrelas" title="Total de estrelas no GitHub" src="https://custom-icon-badges.demolab.com/github/stars/tiagofsil?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"/></a>
-   </p>
+---
 
-   ---
-   
-<img 
-    align=left
-    alt="HTML"
-    title="HTML"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain.svg"  
-/>
-<img
-    align=left
-    alt="CSS3"
-    title="CSS3"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-    />
-<img
-    align=left
-    alt="PostGreeSQL"
-    title="PostGreeSQL"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" 
-    />
-<img
-    align=left
-    alt="PYTHON"
-    title="PTHON"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-   />
-<img
-    align=left
-    alt="Pandas"
-    title="Pandas"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" 
-    />
-<img
-    align=left
-    alt="Selenium"
-    title="Selenium"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" 
-    />
+**Junior Data Analyst**
 
+Systems Analysis and Development student focused on data analysis. I use Python, Pandas, SQL and Excel for data cleaning, spreadsheets and small automations. I currently work as a freelance e-commerce analyst, comparing products across online stores, and I am looking for a junior or internship role in data.
